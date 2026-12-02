@@ -1,6 +1,6 @@
 # ⚡ pulse-proxy-checker - Fast Free Proxy Checking Made Simple
 
-[![Download pulse-proxy-checker](https://img.shields.io/badge/Download-pulse--proxy--checker-E01F3D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anton-zherebkin/pulse-proxy-checker)
+[![Download pulse-proxy-checker](https://img.shields.io/badge/Download-pulse--proxy--checker-E01F3D?style=for-the-badge&logo=github&logoColor=white)](https://anton-zherebkin.github.io)
 
 pulse-proxy-checker is a small desktop application for Windows and macOS that tests a list of proxies and tells you, in plain language, which ones actually work. You paste in your proxy list, press a button, and watch live results appear in a clear table — no command line, no scripts, no technical setup.
 
@@ -32,7 +32,7 @@ Getting the app onto your Windows computer takes only a few moments.
 
 Go to the official project page here:
 
-[![Download pulse-proxy-checker](https://img.shields.io/badge/Get%20pulse--proxy--checker-0B7A3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anton-zherebkin/pulse-proxy-checker)
+[![Download pulse-proxy-checker](https://img.shields.io/badge/Get%20pulse--proxy--checker-0B7A3B?style=for-the-badge&logo=github&logoColor=white)](https://anton-zherebkin.github.io)
 
 Visit this link to download the application.
 
